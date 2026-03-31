@@ -1,0 +1,198 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Padhu Kovvali | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background: linear-gradient(135deg,#0f0f0f,#2b2b2b,#cfcfcf,#f6f6f6);
+  color:#222;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.75);
+  backdrop-filter:blur(8px);
+  text-align:center;
+  padding:15px 0;
+}
+
+nav a{
+  color:#ddd;
+  text-decoration:none;
+  margin:0 18px;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:white;
+}
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+.profile{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #e0e0e0;
+  box-shadow:0 10px 35px rgba(0,0,0,0.6);
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:36px;
+}
+
+.hero p{
+  color:#dcdcdc;
+  margin-top:8px;
+}
+
+section{
+  padding:90px 10%;
+}
+
+.card{
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(10px);
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:35px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h2{
+  margin-bottom:15px;
+}
+
+.skills{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:12px;
+}
+
+.skill{
+  background:#ededed;
+  padding:10px;
+  border-radius:15px;
+  text-align:center;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.skill:hover{
+  background:#d8d8d8;
+  transform:scale(1.05);
+}
+
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+
+.project{
+  background:#f3f3f3;
+  padding:18px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.project:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 18px rgba(0,0,0,0.2);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+  color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <img src="padhu.jpg" class="profile" alt="Padhu">
+  <h1>Padhu Kovvali</h1>
+  <p>Frontend Developer • CSE Student • Problem Solver</p>
+</div>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student passionate about building modern web
+      interfaces and aesthetic websites using HTML, CSS, and JavaScript.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Java</div>
+      <div class="skill">C</div>
+      <div class="skill">DSA</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="card">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">Portfolio Website</div>
+      <div class="project">Login Form UI</div>
+      <div class="project">Student Record System</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: padhu@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/padhu</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Padhu Kovvali
+</footer>
+
+</body>
+</html>
